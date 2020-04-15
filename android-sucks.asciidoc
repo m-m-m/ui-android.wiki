@@ -1,4 +1,4 @@
-= Why android sucks
+= Why android development sucks
 
 Appologies in advance: Here comes my personal shit-storm. In practice I have various android devices and am quite a fan of it from a user-perspective. However, from a developers point of view I hate android.
 
