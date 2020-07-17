@@ -29,7 +29,7 @@ public  void onDrawShadow(android.graphics.Canvas canvas) { throw new RuntimeExc
 public static class MeasureSpec
 ...
 ```
-* The programming APIs are poorly designed, historically grown and simply ugly. Technically it is not even an API but a stub implementation not well designed for testability either. As an experienced Java developer you immediately see that the makers of the APIs for anroid did not have much Java experience and were designing the APIs from a native C developer point of view (similar to `SWT` which API is a similar crime). The makers of Android APIs have been driven by pointless exposure of performance optimizations using integer masked attribute combinations instead of using Enums, flags and structured meaningful typings. 
+* The programming APIs are poorly designed, historically grown and simply ugly. Technically it is not even an API but a stub implementation not well designed for testability either. As an experienced Java developer you immediately see that the makers of the APIs for android did not have much Java experience and were designing the APIs from a native C developer point of view (similar to the `SWT` "API" that is a similar crime). The makers of Android APIs have been driven by pointless exposure of performance optimizations using integer masked attribute combinations instead of using Enums, flags and structured meaningful typings. 
 ** Android wigets have tons of methods taking `int` as argument such as `setOrientation(int)`, `setText(int)`, `setInputType(int`), etc. You need to know where to find the proper constants for providing valid arguments and sometimes even need to mask them with logical `OR` such as `InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD`.
 ** There is no systematics and no consistency in the API. Different widgets offer the same logical thing as methods with totally different names such as `GridView.setNumColumns(int)` vs. `GridLayout.setColumnCount(int)`.
 ** To "improve" the API methods like `Display.getWidth()` and `Display.getHeight()` have been deprecated. Instead you need to do:
@@ -39,12 +39,12 @@ display.getSize(size);
 int width = size.x;
 int height = size.y;
 ```
-** Many general aspects such as `ActionBar` are really messed up and full of quirks. Getting something right with anroid never works intuitive.
+** Many general aspects such as `ActionBar` are really messed up and full of quirks. Getting something right with android never works intuitive.
 ** Instead of creating dedicated widgets for particular purposes like a password input, android comes with ultra generic widgets like `EditText` that is a "text-input", "password-input" and "text-area" in one class fully overblown with methods.
 ** Observing the inheritance of the android widgets is revealing that there was no real API design at all but all was driven by the implementation.
 ** I am not a big fan of CSS but the styling of Android apps is much worse and CSS at least gives you a good flexibility.
-* Entire libraries and functions of anrdoid get deprecated like anrdoid support library. So you end up in documentations like https://developer.android.com/reference/android/support/design/widget/TabLayout[TabLayout] without any hint where to find the proper replacement. Anroid does it's best to let you feel lost in space as developer.
+* Entire libraries and functions of anrdoid get deprecated like anrdoid support library. So you end up in documentations like https://developer.android.com/reference/android/support/design/widget/TabLayout[TabLayout] without any hint where to find the proper replacement. Android does it's best to let you feel lost in space as developer.
 
 == Conclusion
 
-In general it could be so much fun to build (mobile) apps but anroid makes the exeprience for developers so bad that it is almost as shitty as building web applications with HTML5 and JavaScript. Sorry, for being so harsh but I wanted to make my point very clear after all frustration.
+In general it could be so much fun to build (mobile) apps but android makes the exeprience for developers so bad that it is almost as shitty as building web applications with HTML5 and JavaScript. Sorry, for being so harsh but I wanted to make my point very clear after all frustration.
