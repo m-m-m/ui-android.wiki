@@ -43,7 +43,6 @@ int height = size.y;
 ** Instead of creating dedicated widgets for particular purposes like a password input, android comes with ultra generic widgets like `EditText` that is a "text-input", "password-input" and "text-area" in one class fully overblown with methods.
 ** Observing the inheritance of the android widgets is revealing that there was no real API design at all but all was driven by the implementation.
 ** I am not a big fan of CSS but the styling of Android apps is much worse and CSS at least gives you a good flexibility.
-* Entire libraries and functions of anrdoid get deprecated like anrdoid support library. So you end up in documentations like https://developer.android.com/reference/android/support/design/widget/TabLayout[TabLayout] without any hint where to find the proper replacement. Android does it's best to let you feel lost in space as developer.
 
 == Conclusion
 
