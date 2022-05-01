@@ -47,3 +47,11 @@ int height = size.y;
 == Conclusion
 
 In general it could be so much fun to build (mobile) apps but android makes the exeprience for developers so bad that it is almost as shitty as building web applications with HTML5 and JavaScript. Sorry, for being so harsh but I wanted to make my point very clear after all frustration.
+
+== Links
+
+* https://rmirabelle.medium.com/the-android-sdk-is-the-worst-thing-on-earth-c3aaebbd2e6d[The Android SDK is the Worst Thing on Earth]
+* https://github.com/buffermet/why-android-development-sucks#readme[Why android development sucks]
+* https://www.reddit.com/r/androiddev/comments/en5of4/possible_rant_why_android_development_seems_like/[Why Android development seems like a mess?]
+* https://news.ycombinator.com/item?id=25328173[Android is a truly terrible software development platform]
+* https://nofail.de/2011/06/developing-android-sucks/[Developing ANDROID sucks!]
